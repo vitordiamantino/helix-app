@@ -1,0 +1,37 @@
+[
+  {
+    "alerta_id": "ALT-2026-00123",
+    "paciente": {
+      "id": "HLX-00441",
+      "nome": "Ana Carolina Ferreira",
+      "idade": 38,
+      "condicao_principal": "Hipertensão",
+      "genes_relevantes": ["CYP2C9 lento", "HLA-B*5801"]
+    },
+    "medicamento_prescrito": {
+      "nome": "Varfarina",
+      "dose": "5mg",
+      "frequencia": "1x ao dia"
+    },
+    "gene_impactado": {
+      "gene": "CYP2C9",
+      "variante": "*3/*3",
+      "fenotipo": "metabolizador_lento"
+    },
+    "risco": {
+      "descricao": "Paciente possui variante CYP2C9*3/*3 (metabolizador lento). A dose de 5mg pode resultar em acúmulo excessivo e risco aumentado de sangramento. Dose sugerida: 1-2mg com monitoramento semanal do INR.",
+      "nivel": "alto"
+    },
+    "alternativas": [
+      { "nome": "Apixabana 5mg", "motivo": "sem interação CYP2C9" },
+      { "nome": "Dabigatrana 110mg", "motivo": "sem interação CYP2C9" }
+    ],
+    "confianca": {
+      "cpic": 92,
+      "pharmgkb": 88,
+      "fda_label": 100
+    },
+    "status": "pendente_decisao",
+    "criado_em": "2026-05-20T14:32:00Z"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "paciente_id": "HLX-00441",
+  "nome": "Ana Carolina Ferreira",
+  "idade": 38,
+  "genes_mapeados": 80,
+  "variantes_ativas": 2,
+  "genes": [
+    {
+      "gene": "CYP2D6",
+      "variante": "*4/*4",
+      "fenotipo": "metabolizador_lento",
+      "alerta": false,
+      "descricao": "Metabolização reduzida de antidepressivos e opioides"
+    },
+    {
+      "gene": "CYP2C9",
+      "variante": "*3/*3",
+      "fenotipo": "metabolizador_lento",
+      "alerta": true,
+      "descricao": "Metabolização muito reduzida de varfarina e AINEs. Risco de acúmulo e sangramento."
+    },
+    {
+      "gene": "CYP2C19",
+      "variante": "*1/*17",
+      "fenotipo": "metabolizador_rapido",
+      "alerta": false,
+      "descricao": "Metabolização acelerada de inibidores de bomba de prótons e clopidogrel"
+    },
+    {
+      "gene": "TPMT",
+      "variante": "*1/*1",
+      "fenotipo": "metabolizador_normal",
+      "alerta": false,
+      "descricao": "Metabolização normal de azatioprina e mercaptopurina"
+    },
+    {
+      "gene": "HLA-B",
+      "variante": "*5801",
+      "fenotipo": "risco_hipersensibilidade",
+      "alerta": true,
+      "descricao": "Risco de síndrome de Stevens-Johnson com alopurinol"
+    },
+    {
+      "gene": "SLC01B1",
+      "variante": "*5/*1",
+      "fenotipo": "transporte_reduzido",
+      "alerta": false,
+      "descricao": "Redução do transporte hepático de estatinas — risco aumentado de miopatia com doses altas"
+    }
+  ],
+  "sequenciado_em": "2026-05-01T00:00:00Z",
+  "laboratorio": "Laboratório Genômico Parceiro (dados mockados — Sprint 1)",
+  "versao_painel": "80-gene-helix-v2"
+}

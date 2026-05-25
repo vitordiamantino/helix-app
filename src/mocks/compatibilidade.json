@@ -1,0 +1,49 @@
+{
+  "paciente_id": "HLX-00441",
+  "medicamentos": {
+    "uso_continuo": [
+      {
+        "nome": "Warfarina 5mg",
+        "posologia": "1x ao dia",
+        "medico": "Dr. Almeida",
+        "status": "monitorar",
+        "gene_impactado": "CYP2C9",
+        "observacao": "CYP2C9 — metabolizador lento. Ver orientação do médico."
+      },
+      {
+        "nome": "Atenolol 50mg",
+        "posologia": "2x ao dia",
+        "medico": "Dr. Almeida",
+        "status": "compativel",
+        "gene_impactado": null,
+        "observacao": null
+      },
+      {
+        "nome": "Losartana 50mg",
+        "posologia": "1x ao dia",
+        "medico": "Dr. Almeida",
+        "status": "compativel",
+        "gene_impactado": null,
+        "observacao": null
+      }
+    ],
+    "uso_eventual": [
+      {
+        "nome": "Ibuprofeno 600mg",
+        "posologia": "Se necessário",
+        "medico": null,
+        "status": "evitar",
+        "gene_impactado": "CYP2C9",
+        "observacao": "Risco aumentado de sangramento com CYP2C9 lento + Warfarina."
+      },
+      {
+        "nome": "Paracetamol 750mg",
+        "posologia": "Se necessário",
+        "medico": null,
+        "status": "compativel",
+        "gene_impactado": null,
+        "observacao": null
+      }
+    ]
+  }
+}
