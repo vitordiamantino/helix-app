@@ -113,4 +113,4 @@ Toda a documentação de conformidade está em [`docs/politica-privacidade.md`](
 
 ## Equipe
 
-Projeto acadêmico — Disciplina de Engenharia de Software
+Projeto acadêmico — Disciplina de Sistemas de Informação
