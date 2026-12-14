@@ -1,0 +1,81 @@
+/* Estilo da demo. Cores e medidas de src/styles/theme.js. */
+:root {
+  --primary: #1B5E4B;
+  --primary-light: #2D7A63;
+  --accent: #4CAF87;
+  --warning: #B45309;
+  --danger: #DC2626;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --text: #0F172A;
+  --text-2: #475569;
+  --border: #E2E8F0;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+body { font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--text); background: var(--bg); }
+a { color: var(--primary); }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.aviso { background: var(--primary); color: #fff; font-size: 13px; text-align: center; padding: 8px 16px; }
+.topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 14px clamp(16px, 5vw, 48px); background: var(--surface); border-bottom: 1px solid var(--border); }
+.marca { font-size: 22px; font-weight: 700; letter-spacing: -.02em; text-decoration: none; color: var(--primary); }
+.topo nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.topo nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; text-decoration: none; color: var(--text-2); font-weight: 500; }
+.topo nav a:hover { background: var(--bg); }
+.topo nav a[aria-current="page"] { color: var(--primary); background: #E8F3EF; }
+.conteudo { max-width: 880px; margin: 0 auto; padding: 32px clamp(16px, 5vw, 48px) 64px; display: grid; gap: 20px; }
+
+h1 { font-size: clamp(26px, 4.5vw, 38px); line-height: 1.15; letter-spacing: -.02em; }
+h2 { font-size: 20px; letter-spacing: -.01em; }
+h3 { font-size: 15px; margin-top: 16px; }
+.sobretitulo { font-size: 13px; font-weight: 600; color: var(--primary-light); text-transform: uppercase; letter-spacing: .06em; }
+.lead { font-size: 17px; color: var(--text-2); max-width: 56ch; }
+.suave { display: block; font-size: 13px; color: var(--text-2); }
+.obs { font-size: 13px; color: var(--text-2); margin-top: 4px; }
+.nota { font-size: 13px; color: var(--text-2); }
+
+.hero { display: grid; gap: 12px; padding: 24px 0 8px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: clamp(16px, 3vw, 28px); display: grid; gap: 12px; }
+.modulos { list-style: none; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.modulo { height: 100%; text-decoration: none; color: inherit; align-content: start; transition: border-color .2s, transform .2s; }
+.modulo:hover { border-color: var(--primary); transform: translateY(-2px); }
+.modulo p { color: var(--text-2); }
+.seta { font-weight: 600; color: var(--primary); }
+
+.cabecalho { display: grid; gap: 8px; }
+.resumo { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 8px; }
+.resumo dt { font-size: 12px; color: var(--text-2); }
+.resumo dd { font-size: 20px; font-weight: 700; }
+.lista { list-style: none; padding: 0; }
+.lista li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--border); }
+.lista li:first-child { border-top: 0; }
+.selo { flex: none; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.selo.ok { background: #DCFCE7; color: #166534; }
+.selo.atencao { background: #FEF3C7; color: var(--warning); }
+.selo.perigo { background: #FEE2E2; color: #991B1B; }
+.alerta { border-left: 4px solid var(--warning); }
+
+/* Telas que já existiam no repositório */
+.portal-container, .passo-container { display: grid; gap: 12px; }
+.medico-header { display: grid; gap: 2px; color: var(--text-2); font-size: 13px; }
+.medico-header strong { color: var(--text); font-size: 16px; }
+.badge-cooperado { margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: #E8F3EF; color: var(--primary); font-size: 12px; font-weight: 600; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtro, .filtro-ativo { padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); font: inherit; font-weight: 500; cursor: pointer; }
+.filtro-ativo { background: var(--primary); border-color: var(--primary); color: #fff; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 12px; color: var(--text-2); font-weight: 600; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--border); }
+td { padding: 12px 8px 12px 0; border-bottom: 1px solid var(--border); vertical-align: middle; }
+td:last-child span:first-child { margin-right: 8px; }
+.lgpd-badge { justify-self: start; padding: 4px 10px; border-radius: 6px; background: #E8F3EF; color: var(--primary); font-size: 12px; font-weight: 600; }
+fieldset { border: 0; padding: 0; margin-top: 8px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-primary, .btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+.btn-primary { background: var(--primary); border: 1px solid var(--primary); color: #fff; justify-self: start; }
+.btn-primary:hover { background: var(--primary-light); }
+.btn-primary:disabled { background: #94A3B8; border-color: #94A3B8; cursor: not-allowed; }
+.btn-outline { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+.link-btn { justify-self: start; background: none; border: 0; padding: 0; min-height: 44px; color: var(--primary); font: inherit; text-decoration: underline; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) { .modulo { transition: none; } .modulo:hover { transform: none; } }

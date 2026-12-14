@@ -12,6 +12,19 @@ O Helix é composto por três módulos principais:
 | Portal Cooperado | Médico Unimed | Alertas de prescrição em tempo real cruzados com o perfil Helix do paciente |
 | Dashboard Operadora | Gestão Unimed Nacional | KPIs de sinistralidade, adesão, custo evitado e ROI em tempo real |
 
+## Demonstração navegável
+
+Demo estática com dados fictícios: página inicial, app do paciente, portal do médico e consentimento genômico.
+Não tem login, não tem back-end e nada do que é marcado na tela é enviado. Projeto acadêmico (FIAP), sem vínculo com a Unimed.
+
+```
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # gera a pasta out/ (export estático)
+```
+
+Só os arquivos `*.page.jsx` em `src/pages/` viram rota; as demais telas continuam sendo componentes.
+
 ## Stack Tecnológica
 
 Decisão documentada em [`docs/ADR-001-decisao-stack.md`](docs/ADR-001-decisao-stack.md)
